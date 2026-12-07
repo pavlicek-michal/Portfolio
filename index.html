@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Michal Pavlíček | Portfolio</title>
+    <title>Michal Pavlíček | Computer Graphics Engineer</title>
 
     <link rel="stylesheet" href="wrapper.css" />
     <link rel="stylesheet" href="index.css" />
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@500,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap"
       rel="stylesheet"
     />
 
@@ -19,23 +19,22 @@
 
     <meta
       name="description"
-      content="Michal Pavlíček's portfolio website. Developer, informatics student, sportsperson, sci-fi and tech enthusiast."
+      content="Michal Pavlíček — Computer Graphics M.Sc. student at CTU FEL (Prague) focusing on low-level rendering, acceleration structures, and GPU systems (C++, CUDA, OpenGL, Rust)."
     />
     <meta
       name="keywords"
-      content="Michal Pavlíček, developer, informatics, student, sportsperson, sci-fi, tech, enthusiast, portfolio"
+      content="Michal Pavlíček, computer graphics, rendering, C++, CUDA, OpenGL, GLSL, Rust, BVH, ray tracing, portfolio"
     />
     <meta name="author" content="Michal Pavlíček" />
     <meta name="robots" content="index, follow" />
-    <meta name="revisit-after" content="7 days" />
-    <meta name="language" content="en" />
-    <meta name="distribution" content="global" />
-    <meta name="rating" content="general" />
 
-    <meta property="og:title" content="Michal Pavlíček | Portfolio" />
+    <meta
+      property="og:title"
+      content="Michal Pavlíček | Computer Graphics Engineer"
+    />
     <meta
       property="og:description"
-      content="Michal Pavlíček's portfolio website. Developer, informatics student, sportsperson, sci-fi and tech enthusiast."
+      content="M.Sc. Computer Graphics student at CTU FEL (Prague) focusing on low-level rendering, acceleration structures, and GPU systems."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://michal-pavlicek.cz/" />
@@ -43,12 +42,13 @@
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@Pavlyuchenko" />
-    <meta name="twitter:creator" content="@Pavlyuchenko" />
-    <meta name="twitter:title" content="Michal Pavlíček | Portfolio" />
+    <meta
+      name="twitter:title"
+      content="Michal Pavlíček | Computer Graphics Engineer"
+    />
     <meta
       name="twitter:description"
-      content="Michal Pavlíček's portfolio website. Developer, informatics student, sportsperson, sci-fi and tech enthusiast."
+      content="M.Sc. Computer Graphics student at CTU FEL (Prague) focusing on low-level rendering, acceleration structures, and GPU systems."
     />
 
     <script>
@@ -88,96 +88,110 @@
     </nav>
 
     <main>
-      <h2>Hello! I'm</h2>
-      <h1>Michal Pavlíček 👋</h1>
-      <p id="status">Intern at Livesport 🔥</p>
+      <h2>Computer Graphics Engineer</h2>
+      <h1>Michal Pavlíček</h1>
       <p id="desc">
-        I’m a web intern at Livesport, a masters computer graphics student at
-        CTU, Prague, a sportsperson, and a sci-fi and tech enthusiast.
+        M.Sc. Computer Graphics student at CTU FEL (Prague) with production
+        software engineering experience. Building rendering pipelines,
+        acceleration structures, and GPU systems from the ground up.
       </p>
       <div class="button-wrapper">
         <a href="projects" class="primary-button">See my work</a>
-        <a href="about" class="secondary-button">Get to know me</a>
+        <a href="cv.pdf" target="_blank" class="secondary-button">View CV</a>
       </div>
 
       <div id="language-line">
-        <span>python</span>
-        <span>c</span>
-        <span>sql</span>
-        <span>javascript</span>
-        <span>react</span>
-        <span class="sec-techs">java</span>
-        <span>flask</span>
-        <span class="sec-techs">linux</span>
-        <span>git</span>
-        <span class="sec-techs">spring boot</span>
-        <span class="sec-techs">svelte</span>
-        <span class="sec-techs">bash</span>
+        <span>c++</span>
+        <span>cuda</span>
+        <span>opengl</span>
+        <span>glsl</span>
+        <span>rust</span>
+        <span class="sec-techs">c</span>
+        <span class="sec-techs">python</span>
         <span class="sec-techs">typescript</span>
-        <span class="sec-techs">testing</span>
       </div>
     </main>
 
     <section>
-      <h3>A few projects</h3>
+      <h3>Selected projects</h3>
       <div id="projects">
         <a
-          href="https://www.vut.cz/studenti/zav-prace/detail/162862?zp_id=162862"
+          href="https://github.com/pavlicek-michal/ray-tracer-cvut-apg"
+          target="_blank"
+          class="project"
+        >
+          <div class="project-image-wrapper">
+            <img
+              src="imgs/ray_tracing.png"
+              alt="CPU and CUDA GPU Ray Tracer"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-name"><span>01</span> CPU & CUDA Ray Tracer</div>
+        </a>
+
+        <a
+          href="https://github.com/pavlicek-michal/bvh-optimization-cvut-dpg"
+          target="_blank"
+          class="project"
+        >
+          <div class="project-image-wrapper">
+            <img
+              src="imgs/sibenik_B.jpg"
+              alt="Fast Insertion-Based BVH Optimization"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-name">
+            <span>02</span> BVH Optimization using SAH
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/pavlicek-michal/VIZ_VolumetricData"
+          target="_blank"
+          class="project"
+        >
+          <div class="project-image-wrapper">
+            <img
+              src="imgs/volumetric2.png"
+              alt="3D Volumetric CT Visualizer"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-name">
+            <span>03</span> 3D Volumetric CT Visualizer
+          </div>
+        </a>
+
+        <a
+          href="https://www.vut.cz/en/students/final-thesis/detail/162862?zp_id=162862"
           target="_blank"
           class="project"
         >
           <div class="project-image-wrapper">
             <img
               src="imgs/scrabble.png"
-              alt="Scrabble project"
+              alt="Online Scrabble Platform and Rust AI Engine"
               loading="lazy"
             />
           </div>
-          <div class="project-name"><span>1</span> online scrabble with AI</div>
-        </a>
-        <a
-          href="https://velkadomu-sapper.vercel.app/"
-          target="_blank"
-          class="project"
-        >
-          <div class="project-image-wrapper">
-            <img
-              src="imgs/velkadomu.webp"
-              alt="VelkáDomů project"
-              loading="lazy"
-            />
+          <div class="project-name">
+            <span>04</span> Scrabble & Rust AI Engine
           </div>
-          <div class="project-name"><span>2</span> football news website</div>
-        </a>
-        <a href="https://chdcho.cz/" target="_blank" class="project">
-          <div class="project-image-wrapper">
-            <img src="imgs/chdcho.png" alt="Chdcho project" loading="lazy" />
-          </div>
-          <div class="project-name"><span>3</span> web platform with CMS</div>
-        </a>
-        <a href="https://flashscore.com/" target="_blank" class="project">
-          <div class="project-image-wrapper">
-            <img
-              src="imgs/flashscore2.png"
-              alt="VelkáDomů project"
-              loading="lazy"
-              height="50px"
-            />
-          </div>
-          <div class="project-name"><span>4</span> (intern) Flashscore</div>
         </a>
       </div>
 
-      <div class="button-wrapper">
-        <a href="projects" class="primary-button">See more work</a>
-        <a href="about" class="secondary-button">Get to know me</a>
+      <div class="button-wrapper" style="margin-top: 4em">
+        <a href="projects" class="primary-button">All projects</a>
+        <a href="about" class="secondary-button">About me</a>
       </div>
     </section>
 
     <hr />
     <footer>
       <div>
-        <p>© 2024 Michal Pavlíček</p>
+        <p>© 2026 Michal Pavlíček</p>
       </div>
       <div id="footer-button-div">
         <a
@@ -188,7 +202,7 @@
       </div>
       <div id="footer-links">
         <a href="credits">Credits</a>
-        <a href="https://github.com/Pavlyuchenko" target="_blank">GitHub</a>
+        <a href="https://github.com/pavlicek-michal" target="_blank">GitHub</a>
         <a href="https://www.linkedin.com/in/michal-pavlicek/" target="_blank"
           >LinkedIn</a
         >

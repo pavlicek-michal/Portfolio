@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@500,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
 
@@ -52,530 +52,205 @@
     </nav>
 
     <main>
-      <h1>List of my projects</h1>
-      <p id="note">(Highlights are marked with ⭐)</p>
+      <div class="project-list">
+        <article class="project-item">
+          <div class="project-top">
+            <h2>CPU &amp; CUDA GPU Ray Tracer</h2>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack">C++ &middot; CUDA</span>
+            <span class="project-links">
+              <a
+                href="https://github.com/pavlicek-michal/ray-tracer-cvut-apg"
+                target="_blank"
+                >GitHub</a
+              >
+              <a
+                href="https://michal-pavlicek.cz/reports/cuda-kdtree.pdf"
+                target="_blank"
+                >Report</a
+              >
+            </span>
+          </div>
+          <p>
+            CPU software rasterizer and recursive Whitted ray tracer alongside a
+            CUDA GPU ray tracer comparing stack-based, stackless (kd-restart),
+            and short-stack SAH k-d tree traversal. Cut per-thread local memory
+            spill by 89% (288 B &rarr; 32 B) within 0.2% of full-stack
+            traversal.
+          </p>
+        </article>
 
-      <h3>Highlights</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td class="highlight">
-            <a href="https://www.vut.cz/studenti/zav-prace/detail/162862?zp_id=162862" target="_blank">Scrabble</a>
-          </td>
-          <td>
-            (bachelor thesis) online WebSocket-based multiplayer Scrabble with AI
-          </td>
-          <td>
-            <span class="tag svelte">SvelteKit</span>
-            <span class="tag flask">FastAPI</span>
-            <span class="tag java">Rust</span>
-          </td>
-        </tr>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Fast Insertion-Based BVH Optimization</h2>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack"
+              >C++ &middot; Spatial Data Structures</span
+            >
+            <span class="project-links">
+              <a
+                href="https://github.com/pavlicek-michal/bvh-optimization-cvut-dpg"
+                target="_blank"
+                >GitHub</a
+              >
+              <a
+                href="https://michal-pavlicek.cz/reports/bvh-optimization.pdf"
+                target="_blank"
+                >Report</a
+              >
+            </span>
+          </div>
+          <p>
+            Insertion-based BVH optimizer in C++ using branch-and-bound
+            reinsertion, incremental SAH updates, and centroid-based child
+            sorting. Benchmarked across 10 scenes up to 12.7M triangles, cutting
+            SAH cost by up to 55.7% and ray tracing time by up to 59.1% on
+            architectural scenes.
+          </p>
+        </article>
 
-        <tr>
-          <td class="highlight">
-            <a href="https://flashscore.com" target="_blank">Flashscore</a>
-          </td>
-          <td>(internship) part of web team at Livesport</td>
-          <td>
-            <span class="tag react">React</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>3D Volumetric CT Visualizer</h2>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack"
+              >C++ &middot; OpenGL &middot; GLSL &middot; ImGui</span
+            >
+            <span class="project-links">
+              <a
+                href="https://github.com/pavlicek-michal/VIZ_VolumetricData"
+                target="_blank"
+                >GitHub</a
+              >
+              <a
+                href="https://michal-pavlicek.cz/reports/volumetric-ct.pdf"
+                target="_blank"
+                >Report</a
+              >
+            </span>
+          </div>
+          <p>
+            Real-time GPU ray-marching visualizer for anisotropic CT head
+            volumes with 1D transfer functions. Implemented three illustrative
+            rendering pipelines, including a two-pass ClearView pipeline using
+            hit/normal textures for screen-space curvature and interactive
+            focus+context hotspots (67&ndash;120 FPS at 1200&times;800).
+          </p>
+        </article>
 
-        <tr>
-          <td class="highlight">
-            <a href="https://chdcho.cz/" target="_blank">Chdcho.cz</a>
-          </td>
-          <td>
-            (client project) business showcase website with content management
-            system
-          </td>
-          <td>
-            <span class="tag asm">Next.js</span>
-            <span class="tag tina">TinaCMS</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Game Jam Projects</h2>
+            <span class="project-year">2026</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack">Unity &middot; C#</span>
+            <span class="project-links">
+              <a
+                href="https://pospec.itch.io/clockwise-operetta"
+                target="_blank"
+                >Clockwise Operetta</a
+              >
+              <a href="https://pospec.itch.io/fasciination" target="_blank"
+                >Fasciination</a
+              >
+            </span>
+          </div>
+          <p>
+            Programmed core gameplay logic and UX for two browser games in a
+            multidisciplinary team: <em>Clockwise Operetta</em> (GMTK Game Jam
+            2026, ranked #269 / 10,000+) and <em>Fasciination</em>, a
+            typing-driven grid strategy game.
+          </p>
+        </article>
 
-        <tr>
-          <td class="highlight">
-            <a href="https://velkadomu-sapper.vercel.app/" target="_blank">
-              VelkáDomů
-            </a>
-          </td>
-          <td>
-            a football news website with authentication, surveys and a match
-            calendar
-          </td>
-          <td>
-            <span class="tag svelte">Sapper</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-      </table>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Online Scrabble Platform &amp; Rust AI Engine</h2>
+            <span class="project-year">2025</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack"
+              >Rust &middot; FastAPI &middot; SvelteKit</span
+            >
+            <span class="project-links">
+              <a
+                href="https://www.vut.cz/en/students/final-thesis/detail/162862?zp_id=162862"
+                target="_blank"
+                >Thesis</a
+              >
+            </span>
+          </div>
+          <p>
+            B.Sc. thesis (95/100). Full-stack Scrabble platform with real-time
+            WebSocket multiplayer and post-game analysis. Custom Rust AI engine
+            holding 1.23M word forms in a GADDAG, trained on 1M self-played
+            games with Monte Carlo simulations and alpha-beta endgame
+            search&mdash;achieving a 68% win rate over a greedy baseline.
+          </p>
+        </article>
 
-      <h3>2025</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td class="highlight">
-            <a href="https://flashscore.com" target="_blank">Flashscore</a>
-          </td>
-          <td>(internship) part of web team at Livesport</td>
-          <td>
-            <span class="tag react">React</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Language Compiler &amp; TCP/UDP Chat Client</h2>
+            <span class="project-year">2024</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack">C</span>
+          </div>
+          <p>
+            Systems coursework at BUT: a compiler frontend (tokenizer, symbol
+            table, top-down and bottom-up parsers) and a low-level networking
+            chat client supporting both TCP and UDP protocols.
+          </p>
+        </article>
 
-        <tr>
-          <td>
-            <a href="https://koridor-ua.vercel.app/" target="_blank"
-              >Koridor UA</a
-            >
-          </td>
-          <td>
-            (client project) a website for helping people affected by the war
-          </td>
-          <td>
-            <span class="tag react">Astro</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Chdcho.cz</h2>
+            <span class="project-year">2024</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack">Next.js &middot; TinaCMS</span>
+            <span class="project-links">
+              <a href="https://chdcho.cz/" target="_blank">Live</a>
+            </span>
+          </div>
+          <p>
+            Production client website with a headless CMS and custom editorial
+            workflow.
+          </p>
+        </article>
 
-        <tr>
-          <td class="highlight">
-            <a
-              href="https://www.vut.cz/studenti/zav-prace/detail/162862?zp_id=162862"
-              target="_blank"
-              >Scrabble</a
-            >
-          </td>
-          <td>
-            (bachelor thesis) online WebSocket-based multiplayer Scrabble with
-            AI
-          </td>
-          <td>
-            <span class="tag svelte">SvelteKit</span>
-            <span class="tag flask">FastAPI</span>
-            <span class="tag java">Rust</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://github.com/Pavlyuchenko/FIT-VUT/tree/main/ipp"
-              target="_blank"
-              >Language interpreter</a
-            >
-          </td>
-          <td>(school) an interpreter for a custom OOP language</td>
-          <td>
-            <span class="tag flask">Python</span>
-            <span class="tag c">PHP</span>
-          </td>
-        </tr>
-        
-        <tr>
-          <td>
-            <a href="https://twinscoffee.cz/" target="_blank">TwinsCoffee</a>
-          </td>
-          <td>(client project) a small website for local coffee piaggio</td>
-          <td>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-      </table>
-
-      <h3>2024</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://github.com/Pavlyuchenko/IIS24" target="_blank"
-              >Conference managment</a
-            >
-          </td>
-          <td>(school) a web application for managing conferences</td>
-          <td>
-            <span class="tag svelte">SvelteKit</span>
-            <span class="tag flask">Flask</span>
-          </td>
-        </tr>
-
-        <tr>
-          <td>
-            <a href="https://itu-2024.vercel.app/flashcards/1" target="_blank"
-              >Flashcards UI/UX</a
-            >
-          </td>
-          <td>(school) a UI/UX project for a flashcards application</td>
-          <td>
-            <span class="tag svelte">SvelteKit</span>
-          </td>
-        </tr>
-
-          <td>
-              Language Compiler
-          </td>
-          <td>(school) a tokenizer, symtable, top-down and bottom-up parser</td>
-          <td>
-            <span class="tag c">C</span>
-          </td>
-        </tr>
-
-        <tr>
-          <td class="highlight">
-            <a href="https://chdcho.cz/" target="_blank"
-              >Chdcho.cz</a
-            >
-          </td>
-          <td>
-            (client project) business showcase website with content managment
-            system
-          </td>
-          <td>
-            <span class="tag asm">Next.js</span>
-            <span class="tag tina">TinaCMS</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>TCP/UDP chat client</td>
-          <td>(school) a networking project for a chat app</td>
-          <td>
-            <span class="tag c">C</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Advanced Shell script for text parsing</td>
-          <td>(school) a shell script for parsing data from fictious market</td>
-          <td>
-            <span class="tag bash">Bash</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Database for school information system</td>
-          <td>(school) UML diagrams and SQL script for university IS</td>
-          <td>
-            <span class="tag svelte">SQL</span>
-          </td>
-        </tr>
-      </table>
-
-      <h3>2023</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://chat-bot-fight.vercel.app/" target="_blank"
-              >ChatBotFight</a
-            >
-          </td>
-          <td>fun comparison of ChatGPT and Google Bard (deprecated)</td>
-          <td>
-            <span class="tag javascript">Javascript</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://generation-simulation-git-main-pavlyuchenko.vercel.app/" target="_blank"
-              >GenerationSimulation</a
-            >
-          </td>
-          <td>a website for a small band based in Texas</td>
-          <td>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://youtu.be/dYERlP6iEaU" target="_blank">Celeste</a>
-          </td>
-          <td>
-            (school) a simulation of our solar system and a spaceship to Titan
-          </td>
-          <td>
-            <span class="tag java">Java</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Ticklefluff</td>
-          <td>
-            (work) a React application using AI to turn pet images into moving
-            postcards
-          </td>
-          <td>
-            <span class="tag react">React</span>
-            <span class="tag strapi">Strapi</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-      </table>
-
-      <h3>2022</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td>Graph colouring</td>
-          <td>
-            (school) a Java GUI app that solves the graph colouring problem
-          </td>
-          <td>
-            <span class="tag java">Java</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://slibotechny.cz/" target="_blank">Slibotechny</a>
-          </td>
-          <td>political parties watchdog</td>
-          <td>
-            <span class="tag svelte">Sapper</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://pavlyuchenko.github.io/Sudoku/" target="_blank"
-              >Sudoku solver</a
-            >
-          </td>
-          <td>a mini-project for solving sudokus</td>
-          <td>
-            <span class="tag javascript">Javascript</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://github.com/Pavlyuchenko/AutomizationBotMaastrichtHousing"
-              target="_blank"
-              >Automatization bot</a
-            >
-          </td>
-          <td>bot that helped me find a housing in Maastricht</td>
-          <td>
-            <span class="tag flask">Python</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Testing Expobank’s internet banking</td>
-          <td>(work) worked on unit tests for huge internet banking app</td>
-          <td>
-            <span class="tag jasmine">Jasmine</span>
-            <span class="tag java">Java</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://pavlyuchenko.github.io/WaterfallGame/"
-              target="_blank"
-              >Waterfall</a
-            >
-          </td>
-          <td>a small application for a card drinking game</td>
-          <td>
-            <span class="tag javascript">Javascript</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-      </table>
-
-      <h3>2021</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td class="highlight">
-            <a href="https://velkadomu-sapper.vercel.app/" target="_blank">
-              VelkáDomů
-            </a>
-          </td>
-          <td>
-            a football news website with authentication, surveys and a match
-            calendar
-          </td>
-          <td>
-            <span class="tag svelte">Sapper</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://fotbal-propal.vercel.app/" target="_blank"
-              >CMS with custom text editor</a
-            >
-          </td>
-          <td>a custom CMS made for VelkáDomů with a block text editor</td>
-          <td>
-            <span class="tag svelte">Svelte</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://pavlyuchenko.github.io/SIRModel/" target="_blank"
-              >Epidemic model</a
-            >
-          </td>
-          <td>web animation simulation the course of an epidemic</td>
-          <td>
-            <span class="tag javascript">Javascript</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://vanocni-florbalovy-turnaj2-0.vercel.app/"
-              target="_blank"
-              >Sports tournament tracker 2.0</a
-            >
-          </td>
-          <td>
-            a webapp that displays live score, tables and upcoming matches
-          </td>
-          <td>
-            <span class="tag react">React</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Web app for Partners</td>
-          <td>
-            (work) a small website for Partners to help them track messages and
-            issues
-          </td>
-          <td>
-            <span class="tag react">React</span>
-          </td>
-        </tr>
-      </table>
-
-      <h3>2020</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://github.com/Pavlyuchenko/Floorball-Tournament"
-              target="_blank"
-              >Sports tournament tracker
-            </a>
-          </td>
-          <td>
-            first version of a tournament tracker made for anual sports event
-          </td>
-          <td>
-            <span class="tag react">React</span>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-        <tr>
-          <td>Library bot</td>
-          <td>
-            bot that checks when a book in library becomes available and orders
-            it
-          </td>
-          <td>
-            <span class="tag flask">Python</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://youtu.be/MK21ts7MNrw" target="_blank"
-              >Marvel fighting game</a
-            >
-          </td>
-          <td>2D pixel-art game made in Unity (unfinished)</td>
-          <td>
-            <span class="tag unity">Unity</span>
-            <span class="tag c-sharp">C#</span>
-            <span class="tag aseprite">Aseprite</span>
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a href="https://youtu.be/9jMZNNThQiY" target="_blank">Icie</a>
-          </td>
-          <td>2D platformer game made in Unity (unfinished)</td>
-          <td>
-            <span class="tag unity">Unity</span>
-            <span class="tag c-sharp">C#</span>
-            <span class="tag aseprite">Aseprite</span>
-          </td>
-        </tr>
-      </table>
-      <h3>2019</h3>
-      <table>
-        <tr class="table-top-bar">
-          <th>Name</th>
-          <th>Description</th>
-          <th>Tags</th>
-        </tr>
-        <tr>
-          <td>
-            <a
-              href="https://github.com/Pavlyuchenko/Projekt-Jidelna"
-              target="_blank"
-            >
-              Projekt Jídelna
-            </a>
-          </td>
-          <td>
-            my first big project, a website where you can rate school canteen
-            meals
-          </td>
-          <td>
-            <span class="tag flask">Flask</span>
-            <span class="tag html">HTML & CSS</span>
-          </td>
-        </tr>
-      </table>
+        <article class="project-item">
+          <div class="project-top">
+            <h2>Solar System &amp; Titan Mission Simulation</h2>
+            <span class="project-year">2023</span>
+          </div>
+          <div class="project-meta">
+            <span class="project-stack">Java</span>
+            <span class="project-links">
+              <a href="https://youtu.be/dYERlP6iEaU" target="_blank">Demo</a>
+            </span>
+          </div>
+          <p>
+            Numerical simulation of the solar system and a spacecraft trajectory
+            to Titan, built during my exchange year at Maastricht University.
+          </p>
+        </article>
+      </div>
     </main>
 
     <hr />
     <footer>
       <div>
-        <p>© 2024 Michal Pavlíček</p>
+        <p>© 2026 Michal Pavlíček</p>
       </div>
       <div id="footer-button-div">
         <a
@@ -586,7 +261,7 @@
       </div>
       <div id="footer-links">
         <a href="credits">Credits</a>
-        <a href="https://github.com/Pavlyuchenko" target="_blank">GitHub</a>
+        <a href="https://github.com/pavlicek-michal" target="_blank">GitHub</a>
         <a href="https://www.linkedin.com/in/michal-pavlicek/" target="_blank"
           >LinkedIn</a
         >
