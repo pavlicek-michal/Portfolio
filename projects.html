@@ -93,8 +93,8 @@
             CPU software rasterizer and recursive Whitted ray tracer alongside a
             CUDA GPU ray tracer comparing stack-based, stackless (kd-restart),
             and short-stack SAH k-d tree traversal. Cut per-thread local memory
-            spill by 89% (288 B &rarr; 32 B) within 0.2% of full-stack
-            traversal.
+            spill by 89% (288 B &rarr; 32 B) while staying within 3% of the
+            full-stack traversal speed.
           </p>
         </article>
 
@@ -156,7 +156,8 @@
             volumes with 1D transfer functions. Implemented three illustrative
             rendering pipelines, including a two-pass ClearView pipeline using
             hit/normal textures for screen-space curvature and interactive
-            focus+context hotspots (67&ndash;120 FPS at 1200&times;800).
+            focus+context hotspots (67&ndash;120 FPS at 1200&times;800 with 256
+            ray-marching steps). Built in a team of two.
           </p>
         </article>
 
