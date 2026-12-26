@@ -89,6 +89,36 @@
               >
             </span>
           </div>
+          <figure class="project-figure">
+            <div class="project-images">
+              <img
+                src="imgs/projects/bunny-render.webp"
+                alt="Ray-traced render of the Stanford Bunny in brown on a light blue background"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/bunny-heatmap-short-stack.webp"
+                alt="Short-stack traversal heat map of the bunny, mostly green with a few red spots"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/bunny-heatmap-restart.webp"
+                alt="kd-restart traversal heat map of the bunny, with large red areas across the body and ears"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Stanford Bunny render and its k-d tree traversal steps per pixel
+              with short-stack (middle) and kd-restart (right). Blue is 0, green
+              about 100, red 200 or more.
+            </figcaption>
+          </figure>
           <p>
             CPU software rasterizer and recursive Whitted ray tracer alongside a
             CUDA GPU ray tracer comparing stack-based, stackless (kd-restart),
@@ -120,6 +150,35 @@
               >
             </span>
           </div>
+          <figure class="project-figure">
+            <div class="project-images">
+              <img
+                src="imgs/projects/bvh-sponza.webp"
+                alt="Grayscale render of a vaulted arcade in the Sponza scene"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/bvh-conference.webp"
+                alt="Grayscale render of a conference room with chairs around a long table"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/bvh-sibenik.webp"
+                alt="Grayscale render of the Sibenik cathedral interior, looking towards the altar"
+                width="512"
+                height="512"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              Three of the test scenes with their SAH cost reduction: Sponza
+              (55.7%), Conference (51.6%) and Sibenik Cathedral (47.0%).
+            </figcaption>
+          </figure>
           <p>
             Insertion-based BVH optimizer in C++ using branch-and-bound
             reinsertion, incremental SAH updates, and centroid-based child
@@ -151,6 +210,36 @@
               >
             </span>
           </div>
+          <figure class="project-figure">
+            <div class="project-images">
+              <img
+                src="imgs/projects/ct-context-preserving.webp"
+                alt="CT head from the side with translucent brown tissue, showing the skull outline and bright teeth"
+                width="480"
+                height="560"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/ct-importance-aware.webp"
+                alt="CT head from the front, with skull bones and teeth showing through translucent soft tissue"
+                width="480"
+                height="560"
+                loading="lazy"
+              />
+              <img
+                src="imgs/projects/ct-clearview.webp"
+                alt="Gray CT skull with the tooth enamel highlighted in red"
+                width="480"
+                height="560"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>
+              The three rendering pipelines: context-preserving,
+              importance-aware and ClearView, here with enamel in focus and bone
+              as context.
+            </figcaption>
+          </figure>
           <p>
             Real-time GPU ray-marching visualizer for anisotropic CT head
             volumes with 1D transfer functions. Implemented three illustrative
